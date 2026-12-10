@@ -12,7 +12,7 @@ Instagram'da kaydettiğin her şeyi, en eskisine kadar, tek bir panelde göstere
 1. [Git'i kur](https://git-scm.com/download/win) (kurulu değilse).
 2. Bu depoyu bilgisayarına indir:
    ```
-   git clone <depo adresi>
+   git clone https://github.com/KadirKara37/instagram-kaydedilenler.git
    ```
 3. Chrome'da `chrome://extensions` sayfasını aç, sağ üstten **Geliştirici modu**nu aç.
 4. **Paketlenmemiş öğe yükle**'ye bas ve indirdiğin klasörü seç.
@@ -25,6 +25,8 @@ Klasörü sonradan taşıma ya da silme; Chrome eklentiyi doğrudan o klasörden
 1. Klasördeki `Guncelle.bat` dosyasına çift tıkla.
 2. `chrome://extensions` sayfasında eklentinin kartındaki yenile (↻) düğmesine bas.
 3. Instagram sekmesini yenile.
+
+Git kullanmak istemiyorsan: GitHub sayfasında **Code → Download ZIP** ile indir, klasörün içindekileri eski klasörün üzerine çıkar ve aynı şekilde ↻ düğmesine bas.
 
 ## Kullanım
 
